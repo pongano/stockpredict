@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stockforecast-ml"
+version = "0.1.0"
+description = "ML pipelines for stock forecasting"
+requires-python = ">=3.11"
+dependencies = [
+  "pandas>=2.2.3",
+  "numpy>=2.1.1",
+]
+
+[tool.setuptools]
+packages = ["src"]

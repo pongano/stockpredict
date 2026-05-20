@@ -1,0 +1,34 @@
+# Node
+node_modules/
+.next/
+out/
+
+# Python
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Build
+dist/
+build/
+coverage/
+
+# ML artifacts
+ml/artifacts/
+ml/data/raw/
+ml/data/processed/
